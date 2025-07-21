@@ -115,7 +115,7 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
             stats_output = gr.JSON(label="Vehicle Counts")
     
     gr.Examples(
-        examples=[["examples/traffic1.mp4"], ["examples/traffic2.mp4"]],
+        examples=[["examples/example1.mp4"], ["examples/example2.mp4"]],
         inputs=video_input,
         label="Sample Videos"
     )
