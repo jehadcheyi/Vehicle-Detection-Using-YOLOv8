@@ -1,4 +1,3 @@
-ultralytics
 gradio
 opencv-python
 torch
