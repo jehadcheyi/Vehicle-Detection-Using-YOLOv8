@@ -76,7 +76,7 @@ def detect_vehicles(input_video):
         
         # Calculate FPS
         processing_times.append(time.time() - start_time)
-        fps_text = f"FPS: {1/(sum(processing_times[-10:])/len(processing_times[-10:]):.1f}"
+        fps_text = f"FPS: {1/(sum(processing_times[-10:]))/len(processing_times[-10:]):.1f}"
         cv2.putText(frame, fps_text, (10, 30),
                    cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 255), 2)
         
