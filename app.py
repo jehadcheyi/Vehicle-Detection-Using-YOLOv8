@@ -11,7 +11,7 @@ os.environ['YOLO_CONFIG_DIR'] = os.path.expanduser('~/.config/Ultralytics')
 os.makedirs(os.environ['YOLO_CONFIG_DIR'], exist_ok=True)
 
 # Initialize YOLOv9 (will auto-create config)
-model = YOLO("yolov8s.pt")
+model = YOLO("yolov11s.pt")
 
 # Vehicle classes (COCO IDs)
 VEHICLE_CLASSES = {
